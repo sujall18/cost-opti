@@ -230,22 +230,6 @@ Ensure Lambda execution role has the IAM policy above.
 - Docstrings for all public methods
 - Follow PEP 8 (checked via linting)
 
-## Contributing
-
-Contributions welcome! Please:
-1. Add tests for new features
-2. Run full test suite before submitting
-3. Update README with usage examples
-
-## License
-
-MIT License - see LICENSE file for details
-
-## Support
-
-Found an issue? Have questions?
-- Open an issue on [GitHub](https://github.com/sujall18/cost-opti/issues)
-- Check CloudWatch logs for detailed error messages
 
 ---
 
